@@ -1,7 +1,3 @@
-"""Aplikasi Prediksi Churn Pelanggan Telekomunikasi (Tugas Besar ML Part 3).
-Model: Gradient Boosting (pipeline preprocessing + classifier) dari Part 2, file model.pth.
-Jalankan: streamlit run app.py
-"""
 from pathlib import Path
 
 import joblib
@@ -9,7 +5,7 @@ import pandas as pd
 import streamlit as st
 
 MODEL_PATH = Path(__file__).parent / "model.pth"
-THRESHOLD = 0.5  # sama dengan model.predict() pada Part 2
+THRESHOLD = 0.5 
 
 YN = ["No", "Yes"]
 NET = ["No", "Yes", "No internet service"]
